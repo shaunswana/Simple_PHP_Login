@@ -4,7 +4,8 @@ Project Plan
 
   Root directory
          |--Login.php
-         |--Home.php
          |--db_user.php
          |--logout.php
-         |--logout_process.php
+         |--logout_processing.php
+         |--index.php
+         
