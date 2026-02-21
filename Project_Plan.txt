@@ -1,0 +1,10 @@
+Project Plan
+
+1.Directory Structure
+
+  Root directory
+         |--Login.php
+         |--Home.php
+         |--db_user.php
+         |--logout.php
+         |--logout_process.php
